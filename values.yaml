@@ -12,7 +12,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/payment-backend
-  tag: production-18e97b2
+  tag: production-ed74d32
 networkPolicy:
   allowedServices:
     - user-backend
